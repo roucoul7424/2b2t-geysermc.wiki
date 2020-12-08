@@ -2,9 +2,6 @@
 <img src="https://1.bp.blogspot.com/-a5R7P_h1ivs/X8_EMFyoH4I/AAAAAAAAAlg/yqiLYQLcZCcfFKgaWU934hbLtrqGw-xqwCLcBGAsYHQ/w945-h600-p-k-no-nu/untitled.png"/>
 
 
-
-
-
 # command:
 <img src="https://cdn-images-1.medium.com/max/947/1*IdpTMzcLP9HrI7GVYKfLgA.png" alt="HACKING ANDROID WITH TERMUX | LaptrinhX"/>
 
@@ -125,7 +122,10 @@ and cherche for the port (in my case its 25566):
 
 `java -jar BungeeCord.jar`
 
-#go on geyser app
+
+
+go on geyser app
+-----------------------------
 
 then click on java server
 
@@ -137,7 +137,10 @@ for the port
 
 `the port that you had to remember (in our case 25566)`
 
-#go to mcpe
+
+
+go to mcpe
+-----------------------------
 
 add a server:
 
@@ -145,6 +148,10 @@ server ip: `localhost`
 
 server port: `19132`
 
-or 
+
+
+or
+
+ 
 
 just go in friends and you should have an entry whit name : geysermc
