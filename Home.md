@@ -96,13 +96,20 @@ Go to where it says:
 
 Change it to:
 
-  `const targetClient = mc.createClient({
+  `const targetClient = mc.createClient({`
+
     host: host,
+
     port: port,
+
     username: 'your.java.edition.login@email.com',
+
     password: 'your_minecraft_password'
+
     keepAlive: false,
+
     version: version
-  })`
+
+` })`
   
 Ctrl + O, enter, Ctrl + X
