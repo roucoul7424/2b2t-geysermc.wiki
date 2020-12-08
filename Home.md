@@ -58,6 +58,8 @@ java -jar BungeeCord.jar`
 
 `cd examples/proxy`
 
+`apt install nano`
+
 `nano proxy.js`
 
 Go to where it says:
@@ -98,3 +100,51 @@ Change it to:
 ` })`
   
 Ctrl + O, enter, Ctrl + X
+
+`nano proxy.js`
+
+go to line 74
+
+and cherche for the port (in my case its 25566):
+
+`const srv = mc.createServer({`
+
+  'online-mode': false,
+
+  port: 25566,
+
+  keepAlive: false,
+
+  version: version
+
+`})`
+
+`node proxy.js 2b2t.org 1.12.2`
+
+`cd ~/bungee`
+
+`java -jar BungeeCord.jar`
+
+#go on geyser app
+
+then click on java server
+
+for the server adress type
+
+`localhost`
+
+for the port 
+
+`the port that you had to remember (in our case 25566)`
+
+#go to mcpe
+
+add a server:
+
+server ip: `localhost`
+
+server port: `19132`
+
+or 
+
+just go in friends and you should have an entry whit name : geysermc
