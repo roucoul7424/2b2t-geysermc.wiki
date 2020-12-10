@@ -116,6 +116,12 @@ and cherche for the port (in my case its 25566):
 
 `})`
 
+`screen -S proxy bash`
+
+`cd ~/proxy/node-minecraft-protocol/examples/proxy`
+
+`npm install minecraft-protocol`
+
 `node proxy.js 2b2t.org 1.12.2`
 
 `cd ~/bungee`
